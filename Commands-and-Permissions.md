@@ -16,3 +16,7 @@
 **Note:** _[]_ means required argument. 
 If you want more commands to be added, create a issue [here](https://github.com/iDev24/PexShortener/issues) and in it's title, add this: [Feature Request] . Please, add as much information as possible so that we can create the command exactly as you want. 
 To report any issue, just create an issue [here](https://github.com/iDev24/PexShortener/issues), and explain what happeans and explain how to reproduce the issue.
+
+
+* [Spigot plugin page](https://www.spigotmc.org/resources/pexshortener-reloaded.9670/)
+**Wiki[Wiki](https://github.com/iDev24/PexShortener/wiki)**
