@@ -1,5 +1,5 @@
 | Command  | Usagge | Permission |
-| ------------- | ------------- | ------------- |
+| --------------- | -------------------------- | ----------------------- |
 | /setrank | /setrank <player> <groupname>  | pxshort.setrank |
 | /delrank | /delrank <player> <groupname>  | pxshort.delrank |
 | /addgroup | /addgroup <groupname> | pxshort.addgroup |
