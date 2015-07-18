@@ -1,3 +1,8 @@
 Welcome to the PexShortener Reloaded wiki!
 
 Here you can find useful info about this plugin.
+
+# Wiki Pages:
+* [Commands and Permissions](https://github.com/iDev24/PexShortener/wiki/Commands-and-Permissions)
+* How to report a bug
+* How to make a feature request
